@@ -108,16 +108,3 @@ ML_PROJECT_01_ECOMMERCE/
 ├── README.md                   # FILE
 
 
----
-
-### Important
-
-Don't worry about **deployment** yet.
-
-We first want to make the project clean and understandable.
-
-After this, we'll do something very important for your portfolio:
-
-**GitHub → screenshots/visualizations → requirements.txt → clean project structure → Git commit → GitHub upload.**
-
-And we'll do it step-by-step, with me explicitly saying **FILE** or **FOLDER** every time.
