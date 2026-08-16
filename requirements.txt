@@ -1,0 +1,17 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+openpyxl
+joblib
+jupyter
+
+| Library        | Used for                 |
+| -------------- | ------------------------ |
+| `pandas`       | Data manipulation        |
+| `numpy`        | Numerical calculations   |
+| `matplotlib`   | Graphs                   |
+| `scikit-learn` | ML models + evaluation   |
+| `openpyxl`     | Reading `.xlsx`          |
+| `joblib`       | Saving the trained model |
+| `jupyter`      | Running the notebook     |
